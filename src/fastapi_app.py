@@ -25,3 +25,8 @@ async def metrics():
         "method": "GET",
         "status": "healthy",
     }
+
+
+@app.get("/version")
+async def version():
+    return {"version": "1.3.0"}
