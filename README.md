@@ -1,8 +1,16 @@
 # sentinel-foundry-144 — Ryan Vo
 
-Current version: `1.3.0`.
+Current version: `1.4.0`.
 
 > Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
 
 
 Maintainer: Ryan Vo <ryandtvo@gmail.com>
+
+## Endpoints
+
+- `GET /hello` — returns greeting
+- `GET /health` — health check
+- `GET /status` — service status
+- `GET /metrics` — metrics
+- `GET /version` — version information
