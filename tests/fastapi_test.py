@@ -1,7 +1,14 @@
+from pathlib import Path
+
 from fastapi.testclient import TestClient
+
 from src.fastapi_app import app
 
 client = TestClient(app)
+
+_VERSION = (Path(__file__).resolve().parent.parent / "VERSION").read_text(
+    encoding="utf-8"
+).strip()
 
 
 def test_hello():
@@ -40,4 +47,4 @@ def test_version():
     response = client.get("/version")
     assert response.status_code == 200
     data = response.json()
-    assert data == {"version": "1.3.0"}
+    assert data == {"version": _VERSION}
