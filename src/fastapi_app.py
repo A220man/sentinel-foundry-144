@@ -1,6 +1,14 @@
+from pathlib import Path
+
 from fastapi import FastAPI
 
 app = FastAPI()
+
+_VERSION_FILE = Path(__file__).resolve().parent.parent / "VERSION"
+
+
+def _read_version() -> str:
+    return _VERSION_FILE.read_text(encoding="utf-8").strip()
 
 
 @app.get("/hello")
@@ -29,4 +37,4 @@ async def metrics():
 
 @app.get("/version")
 async def version():
-    return {"version": "1.3.0"}
+    return {"version": _read_version()}
