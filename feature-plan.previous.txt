@@ -1,21 +1,32 @@
 {
   "schema_version": 1,
-  "current_feature": "fastapi_backend",
+  "current_feature": "react_ui",
   "features": [
     {
-      "id": "fastapi_backend",
-      "title": "FastAPI backend service",
+      "id": "continue-implementation",
+      "title": "Continue implementation and resolve known failures",
       "status": "done",
-      "acceptance": ["Provides a /hello endpoint returning a JSON with message"],
-      "implementation": ["src/fastapi_app.py"],
-      "tests": ["tests/fastapi_test.py"]
+      "acceptance": [
+        "Run checks, fix failures, and implement the next planned feature",
+        "Added /health endpoint with corresponding test"
+      ],
+      "implementation": [
+        "src/fastapi_app.py: Added /health route"
+      ],
+      "tests": [
+        "tests/fastapi_test.py: Added test_health test case"
+      ]
     },
     {
       "id": "react_ui",
       "title": "React UI",
-      "status": "planned",
-      "acceptance": ["Serves a static HTML page that fetches /hello and displays the message"],
-      "implementation": [],
+      "status": "in_progress",
+      "acceptance": [
+        "Serves a static HTML page that fetches /hello and displays the message"
+      ],
+      "implementation": [
+        "public/index.html: React page fetching /hello"
+      ],
       "tests": []
     }
   ]
