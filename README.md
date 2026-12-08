@@ -1,6 +1,6 @@
 # sentinel-foundry-144 — Ryan Vo
 
-Current version: `1.5.0`.
+Current version: `1.6.0`.
 
 > Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
 
@@ -14,3 +14,7 @@ Maintainer: Ryan Vo <ryandtvo@gmail.com>
 - `GET /status` — service status
 - `GET /metrics` — metrics
 - `GET /version` — version information
+
+## Frontend
+
+- `/` (public/index.html) — static React page that fetches `/hello` and displays the message
