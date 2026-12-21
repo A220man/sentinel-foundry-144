@@ -23,7 +23,7 @@ async def health():
 
 @app.get("/status")
 async def status():
-    return {"version": "1.1.0"}
+    return {"version": _read_version()}
 
 
 @app.get("/metrics")
