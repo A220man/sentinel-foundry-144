@@ -48,3 +48,10 @@ def test_version():
     assert response.status_code == 200
     data = response.json()
     assert data == {"version": _VERSION}
+
+
+def test_app_info():
+    response = client.get("/app-info")
+    assert response.status_code == 200
+    data = response.json()
+    assert data == {"name": "sentinel-foundry-144", "version": _VERSION}
