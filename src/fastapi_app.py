@@ -38,3 +38,8 @@ async def metrics():
 @app.get("/version")
 async def version():
     return {"version": _read_version()}
+
+
+@app.get("/app-info")
+async def app_info():
+    return {"name": "sentinel-foundry-144", "version": _read_version()}

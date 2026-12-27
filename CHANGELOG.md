@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.8.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.7.1 — app-info endpoint added
+
+Added /app-info endpoint returning application name and version.
+Added test for /app-info endpoint.
+
 ## 1.7.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
